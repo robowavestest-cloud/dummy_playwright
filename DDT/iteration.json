@@ -1,0 +1,12 @@
+[{
+    "greet" :"hello",
+    "display" : "shinchan"
+},
+{
+    "greet" :"hii",
+    "display" : "shinchan"
+},
+{
+    "greet" :"bye",
+    "display" : "shinchan"
+}]
